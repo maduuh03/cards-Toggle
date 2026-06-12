@@ -1,22 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Cards Toggle</title>
 </head>
 <body>
-   <div class="card">
-    <img src="https://toptripadventure.com.br/wp-content/uploads/2020/01/pontaGrossa.jpg" alt="">
-    <h2>Buraco do Padre</h2>
-    <p>Um excelente ponto turistico em Ponta Grossa</p>
-   </div> 
-   <div class="card desligar">
-    <img src="https://grupocataratas.com/wp-content/uploads/2020/07/FOTOS_PN_CATARATAS_00007-scaled.jpg" alt="">
-    <h2>Cataratas do Iguaçu</h2>
-    <p>Um excelente ponto turistico em Ponta Grossa</p>
-</div> 
-    <button id="botao">Alternar</button>
+    <center>
+    <h1>Pontos Turisticos</h1>
+    <div class="card" id="card1">
+        <img src="https://toptripadventure.com.br/wp-content/uploads/2020/01/pontaGrossa.jpg">
+        <h2>Buraco do padre</h2>
+        <p>Um excelente ponto turistico em Ponta Grossa</p>
+
+    </div>
+     <div class="card desligar" id="card2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7gvGpsEoXRs_zPGKK-hnvo9palYgVAwL8Mg&s">
+        <h2>Cataratas do Iguaçu</h2>
+        <p>Um excelente ponto turistico em Ponta Grossa</p>
+
+    </div>
+
+    </center>
+
+    <script>
+        cartao1 = document.getElementById("card1");
+        cartao2 = document.getElementById("card2");
+
+        cartao1.addEventListener("mouseover", ()=>{
+            cartao1.classList.toggle("desligar");
+            cartao2.classList.toggle("desligar");
+    })
+        cartao2.addEventListener("mouseover", ()=>{
+            cartao1.classList.toggle("desligar");
+            cartao2.classList.toggle("desligar");
+    })
+
+    </script>
 </body>
 </html>
